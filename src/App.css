@@ -1,0 +1,9 @@
+/* App specific styles can go here */
+/* Currently using component-specific CSS and global index.css */
+#root {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
